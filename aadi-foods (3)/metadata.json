@@ -1,0 +1,5 @@
+{
+  "name": "Aadi Foods",
+  "description": "A digital restaurant QR menu and order management system. Customers can register, log in, view menus, and place orders, while staff and admin users manage operations from a secure dashboard.",
+  "requestFramePermissions": []
+}
